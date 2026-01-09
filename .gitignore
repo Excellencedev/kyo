@@ -3,7 +3,6 @@
 .metals
 project/target
 project/project
-.vscode
 target
 *.log
 graal_dumps
@@ -15,3 +14,5 @@ jmh-result.json
 *.gpg
 test-output
 .DS_Store
+config.bat
+node_modules
